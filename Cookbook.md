@@ -6,7 +6,7 @@ AccessControlService accessControlService=new DefaultAccessControlService();
 UserService userService= accessControlService.getUserService();
 
 //set the CRUD Context
-AccessControlContext ctx=new AccessControlContext("system-user",null);
+AccessControlContext ctx=new AccessControlContext("system-user","performing CRUD on admin user");
 
 //Create a user model
 User user=new User();
