@@ -55,7 +55,7 @@ userService.createUserGroup(userGroup,ctx)
 
 This API is thoroughly tested and you can find the JUnit test cases in the project.
 
-For more help on using the API explore the [cookbook](https://github.com/kgsnipes/).
+For more help on using the API explore the [cookbook](https://github.com/kgsnipes/access-control/wiki/Cookbook).
 
 
     
