@@ -74,35 +74,6 @@ userService.addUserToUserGroup("usertoaddtogroup","foraddinguser",ctx);
 //removing user from usergroup
 userService.removeUserFromUserGroup("tesuser123456789","usergroup100123",ctx);
 
-//remove usergroup from another usergroup
-userService.removeUserGroupFromUserGroup("usergroup10012341","usergroup10012361",ctx);
-
-//fetch the parent user groups for a usergroup
-PageResult<UserGroup> groups=userService.getParentUserGroupsForUserGroup("usergroup10012343",1);
-
-//fetch all child usergroup for a user group hierarchy
-PageResult<UserGroup> groups=userService.getAllChildUserGroupsForUserGroup("uugg11220",1);
-
-//create a permission
-userService.createPermission(new AccessPermission("READ","User"),ctx);
-
-//enable a permission
-userService.enablePermission(permission,userGroup,ctx);
-
-//disable the permission
-userService.disablePermission(permission1,userGroup,ctx);
-
-//get the spring security password encoder
-userService.getPasswordEncoder();
-
-//get the spring security userdetailsservice
-userService.getUserDetailsService();
-userService.getUserDetailsService().loadUserByUsername("userisunique");
-
-
-
-
-
 
 ```
 
