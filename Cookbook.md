@@ -1,3 +1,5 @@
+View the initial config setup for your application here [Initial Configuation & Setup](https://github.com/kgsnipes/access-control/wiki/Initial-Configuration-and-Setup)
+
 ```
 import com.accesscontrol.services
 // load up the API with the Spring Container
