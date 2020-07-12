@@ -1,7 +1,7 @@
 ### Dependency configuration
 
 ```
-//Download the JAR  access-control-1.0-SNAPSHOT-jar-with-dependencies.jar under the lib(create if not present) folder in your Maven Project
+//Download the JAR  access-control-1.X-SNAPSHOT-jar-with-dependencies.jar under the lib(create if not present) folder in your Maven Project
 
 //Configure the POM dependency for Maven Projects
 
@@ -11,7 +11,7 @@
     <artifactId>access-control</artifactId>
     <scope>system</scope>
     <version>1.0</version>
-    <systemPath>${basedir}/lib/access-control-1.0-SNAPSHOT-jar-with-dependencies.jar</systemPath>
+    <systemPath>${basedir}/lib/access-control-1.X-SNAPSHOT-jar-with-dependencies.jar</systemPath>
 </dependency>
 
 // adding Log4J2 dependencies
