@@ -6,3 +6,4 @@
 - enabling rest endpoints to expose the API as GraphQL.
 - enhance the cookbook.
 - develop a sample application with this library.
+- add more unit test for better code coverage.
